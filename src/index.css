@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0f;
+  color: #f1f1f3;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Transcript glow effects */
+.glow-red {
+  text-shadow:
+    0 0 8px rgba(239, 68, 68, 0.9),
+    0 0 20px rgba(239, 68, 68, 0.5);
+  color: #fca5a5;
+}
+
+.glow-yellow {
+  text-shadow:
+    0 0 8px rgba(234, 179, 8, 0.9),
+    0 0 20px rgba(234, 179, 8, 0.5);
+  color: #fde047;
+}
+
+/* Thumbs-up fade animation */
+@keyframes thumbsFadeIn {
+  0% { opacity: 0; transform: scale(0.7) translateY(10px); }
+  30% { opacity: 1; transform: scale(1.05) translateY(0); }
+  70% { opacity: 1; transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(0.9) translateY(-5px); }
+}
+
+.thumbs-up-anim {
+  animation: thumbsFadeIn 1.3s ease-in-out forwards;
+}
+
+/* Warning box slide-in */
+@keyframes slideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.warning-slide {
+  animation: slideDown 0.25s ease-out forwards;
+}
+
+/* Score bar fill animation */
+@keyframes barFill {
+  from { width: 0%; }
+}
+
+.bar-fill {
+  animation: barFill 1s ease-out forwards;
+}
