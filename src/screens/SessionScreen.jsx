@@ -3,7 +3,7 @@
 export default function SessionScreen() {
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-950 text-white">
-      <p className="text-gray-400">Session screen — coming in Step 4</p>
+      <p className="text-gray-400">Session screen</p>
     </div>
   );
 }
